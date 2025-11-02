@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cafe-ordering-react/static/css/main.ceb2ebcf.css",
+    "main.js": "/cafe-ordering-react/static/js/main.783c8220.js",
+    "index.html": "/cafe-ordering-react/index.html",
+    "main.ceb2ebcf.css.map": "/cafe-ordering-react/static/css/main.ceb2ebcf.css.map",
+    "main.783c8220.js.map": "/cafe-ordering-react/static/js/main.783c8220.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ceb2ebcf.css",
+    "static/js/main.783c8220.js"
+  ]
+}
